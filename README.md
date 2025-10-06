@@ -28,9 +28,7 @@ Este repositorio es un ejemplo de código que reciben los que están apuntados a
 ```json
 {
   "status": "OK",
-  "processedAt": "2025-10-06T12:34:56.789Z",
-  "payload": { /* eco del payload original */ },
-  "result": { "processed": true }
+  "processedAt": "2025-10-06T12:34:56.789Z"
 }
 ```
 4) A recibe el callback y continúa hasta `AllDone`.
